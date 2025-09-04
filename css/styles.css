@@ -35,15 +35,6 @@ body {
   font-size: 30px;
 }
 
-.right h2 {
-  opacity: 0.8;
-  /* Opacidad inicial para que no se vea tan fuerte */
-  transform: scale(1);
-  /* Estado inicial del tamaño */
-  transition: opacity 0.9s ease, transform 0.9s ease;
-}
-
-
 
 .buttons {
   display: flex;
