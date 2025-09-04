@@ -24,7 +24,7 @@ body {
   background: #fff;
   padding: 20px;
   border-radius: 10px;
-  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
@@ -34,6 +34,16 @@ body {
   color: #000000;
   font-size: 30px;
 }
+
+.right h2 {
+  opacity: 0.8;
+  /* Opacidad inicial para que no se vea tan fuerte */
+  transform: scale(1);
+  /* Estado inicial del tamaño */
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+
 
 .buttons {
   display: flex;
@@ -69,7 +79,7 @@ button:hover {
   background: #fff;
   padding: 20px;
   border-radius: 10px;
-  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
@@ -88,15 +98,15 @@ button:hover {
   margin-top: 20px;
 }
 
-hr{
-    margin: 40px 0;
+hr {
+  margin: 40px 0;
 }
 
-img{
-    margin-top: 30px;
+img {
+  margin-top: 30px;
 }
 
-#mainLink{
-    margin-top: 20px;
-    display: block;
+#mainLink {
+  margin-top: 20px;
+  display: block;
 }
