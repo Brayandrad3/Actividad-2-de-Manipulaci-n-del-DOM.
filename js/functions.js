@@ -77,6 +77,12 @@ function addParagraph() {
     document.getElementById("extraParagraphs").appendChild(parrafo);
 }
 
+function removeParagraph() {
+    const p = document.getElementById("extraParagraphs");
+    const ultimo = p.lastElementChild;
+    p.removeChild(ultimo);
+}
+
 
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
@@ -94,6 +100,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnChangeTitle').addEventListener('click', changeTitle);
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph);
     document.getElementById('btnAddParagraph').addEventListener('click', addParagraph);
+    document.getElementById('btnRemoveParagraph').addEventListener('click', removeParagraph);
 
 
 
