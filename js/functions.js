@@ -71,6 +71,13 @@ function changeParagraph() {
     mainParagraph.textContent = prompt('Escribe el nuevo párrafo:');
 }
 
+function addParagraph() {
+    const parrafo = document.createElement("p");
+    parrafo.innerHTML = prompt("Escribe el texto para el nuevo párrafo:");
+    document.getElementById("extraParagraphs").appendChild(parrafo);
+}
+
+
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
     //Aqui agregamos los eventos para ejecutar la fincion correspondiente
@@ -86,6 +93,8 @@ document.addEventListener('DOMContentLoaded', function () {
     //Contenidos (4)
     document.getElementById('btnChangeTitle').addEventListener('click', changeTitle);
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph);
+    document.getElementById('btnAddParagraph').addEventListener('click', addParagraph);
+
 
 
 })
