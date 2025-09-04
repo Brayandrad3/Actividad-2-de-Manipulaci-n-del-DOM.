@@ -23,6 +23,17 @@ function star() {
     title.style.transform = 'rotate(360deg)';
 }
 
+function gif() {
+
+    title.innerText = 'GIF';
+    title.style.transform = 'rotate(-360deg)'
+
+    figure.style.backgroundSize = 'cover';
+    figure.style.backgroundImage = 'url(img/gif.gif)';
+    figure.style.backgroundColor = '#ffffff'
+
+}
+
 
 
 
