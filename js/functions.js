@@ -47,6 +47,12 @@ function moveDown() {
     figure.style.transform = 'translateY(45px)';
 }
 
+function moveLeft() {
+    title.innerText = 'Mover izquierda';
+
+    figure.style.transform = 'translateX(-100px)';
+}
+
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
     //Aqui agregamos los eventos para ejecutar la fincion correspondiente
@@ -57,5 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnAnim').addEventListener('click', animation);
     document.getElementById('btnMoveUp').addEventListener('click', moveUp);
     document.getElementById('btnMoveDown').addEventListener('click', moveDown);
+    document.getElementById('btnMoveLeft').addEventListener('click', moveLeft);
+    document.getElementById('btnMoveRight').addEventListener('click', moveRight);
 
 })
