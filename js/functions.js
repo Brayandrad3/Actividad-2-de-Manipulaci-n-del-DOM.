@@ -41,6 +41,11 @@ function moveUp() {
     figure.style.transform = 'translateY(-45px)';
 }
 
+function moveDown() {
+    title.innerText = 'Mover abajo';
+
+    figure.style.transform = 'translateY(45px)';
+}
 
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
@@ -51,5 +56,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnGif').addEventListener('click', gif);
     document.getElementById('btnAnim').addEventListener('click', animation);
     document.getElementById('btnMoveUp').addEventListener('click', moveUp);
+    document.getElementById('btnMoveDown').addEventListener('click', moveDown);
 
 })
