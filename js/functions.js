@@ -53,6 +53,12 @@ function moveLeft() {
     figure.style.transform = 'translateX(-100px)';
 }
 
+function moveRight() {
+    title.innerText = 'Mover derecha';
+
+    figure.style.transform = 'translateX(100px)';
+}
+
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
     //Aqui agregamos los eventos para ejecutar la fincion correspondiente
