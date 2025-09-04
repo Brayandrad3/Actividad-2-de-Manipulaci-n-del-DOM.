@@ -35,6 +35,11 @@ function animation() {
     figure.style.clipPath = 'none'
 }
 
+function moveUp() {
+    title.innerText = 'Mover arriba';
+
+    figure.style.transform = 'translateY(-45px)';
+}
 
 
 //Conexion de eventos
@@ -45,5 +50,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnStar').addEventListener('click', star);
     document.getElementById('btnGif').addEventListener('click', gif);
     document.getElementById('btnAnim').addEventListener('click', animation);
+    document.getElementById('btnMoveUp').addEventListener('click', moveUp);
 
 })
