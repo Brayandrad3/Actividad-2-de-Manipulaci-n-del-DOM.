@@ -66,6 +66,11 @@ function changeTitle() {
     mainTitle.textContent = prompt('Escribe el nuevo título:');
 }
 
+function changeParagraph() {
+    const mainParagraph = document.getElementById('mainParagraph');
+    mainParagraph.textContent = prompt('Escribe el nuevo párrafo:');
+}
+
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
     //Aqui agregamos los eventos para ejecutar la fincion correspondiente
@@ -80,6 +85,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnMoveRight').addEventListener('click', moveRight);
     //Contenidos (4)
     document.getElementById('btnChangeTitle').addEventListener('click', changeTitle);
+    document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph);
 
 
 })
