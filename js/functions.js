@@ -1,6 +1,7 @@
 const figure = document.getElementById('figure');
 const title = document.getElementById('title');
 
+//Manipulacion de Estilos
 
 function circle() {
     title.innerText = 'Circulo';
@@ -8,7 +9,6 @@ function circle() {
     figure.style.borderRadius = '50%';
     figure.style.clipPath = 'none'
 }
-
 
 function star() {
     title.innerText = 'Estrella';
@@ -59,6 +59,13 @@ function moveRight() {
     figure.style.transform = 'translateX(100px)';
 }
 
+//Manipulacion de contenidos
+
+function changeTitle() {
+    const mainTitle = document.getElementById('mainTitle');
+    mainTitle.textContent = prompt('Escribe el nuevo título:');
+}
+
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
     //Aqui agregamos los eventos para ejecutar la fincion correspondiente
@@ -71,5 +78,8 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnMoveDown').addEventListener('click', moveDown);
     document.getElementById('btnMoveLeft').addEventListener('click', moveLeft);
     document.getElementById('btnMoveRight').addEventListener('click', moveRight);
+    //Contenidos (4)
+    document.getElementById('btnChangeTitle').addEventListener('click', changeTitle);
+
 
 })
