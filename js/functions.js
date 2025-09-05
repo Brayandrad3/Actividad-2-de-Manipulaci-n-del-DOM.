@@ -121,9 +121,9 @@ function chooseFigure() {
 }
 
 
-const arregloImagenes = ["img/imagen.jpg", "img/imagen2.jpg", "img/imagen3.jpg"];
+const arregloImagenes = ['img/imagen.jpg', 'img/imagen2.jpg', 'img/imagen3.jpg'];
 let index = 0;
-const imagen = document.getElementById("mainImage");
+const imagen = document.getElementById('mainImage');
 
 function changeImageNext() {
     index = (index + 1) % arregloImagenes.length;
@@ -133,6 +133,15 @@ function changeImageNext() {
 function changeImagePrev() {
     index = (index - 1) % arregloImagenes.length;
     imagen.src = arregloImagenes[index];
+}
+
+function toggleImage() {
+    if (imagen.style.display === 'none') {
+        imagen.style.display = 'block';
+        imagen.style.margin = '30px auto'; // mostrar
+    } else {
+        imagen.style.display = 'none'; // ocultar
+    }
 }
 
 
@@ -159,6 +168,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure);
     document.getElementById('btnChangeImageNext').addEventListener('click', changeImageNext);
     document.getElementById('btnChangeImagePrev').addEventListener('click', changeImagePrev);
+    document.getElementById('btnToggleImage').addEventListener('click', toggleImage);
 
 
 
