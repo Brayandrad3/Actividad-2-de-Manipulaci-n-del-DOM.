@@ -157,6 +157,10 @@ function changeLink() {
     url.setAttribute('href', newUrl);    
 }
 
+function openLink() {
+    url.setAttribute('target','_blank')
+}
+
 
 
 //Conexion de eventos
@@ -184,7 +188,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnToggleImage').addEventListener('click', toggleImage);
     document.getElementById('btnChangeAlt').addEventListener('click', changeAlt);
     document.getElementById('btnChangeLink').addEventListener('click', changeLink);
-
+    document.getElementById('btnOpenLink').addEventListener('click', openLink);
 
 
 
