@@ -63,22 +63,22 @@ function moveRight() {
 
 function changeTitle() {
     const mainTitle = document.getElementById('mainTitle');
-    mainTitle.textContent = prompt('Escribe el nuevo título:');
+    mainTitle.textContent = prompt('Escriba el nuevo título:');
 }
 
 function changeParagraph() {
     const mainParagraph = document.getElementById('mainParagraph');
-    mainParagraph.textContent = prompt('Escribe el nuevo párrafo:');
+    mainParagraph.textContent = prompt('Escriba el nuevo párrafo:');
 }
 
 function addParagraph() {
-    const parrafo = document.createElement("p");
-    parrafo.innerHTML = prompt("Escribe el texto para el nuevo párrafo:");
-    document.getElementById("extraParagraphs").appendChild(parrafo);
+    const parrafo = document.createElement('p');
+    parrafo.innerHTML = prompt('Escriba el texto para el nuevo párrafo:');
+    document.getElementById('extraParagraphs').appendChild(parrafo);
 }
 
 function removeParagraph() {
-    const p = document.getElementById("extraParagraphs");
+    const p = document.getElementById('extraParagraphs');
     const ultimo = p.lastElementChild;
     p.removeChild(ultimo);
 }
@@ -92,7 +92,7 @@ function hexColor() {
 }
 
 function chooseFigure() {
-    let f = prompt('Elige el número de la figura que deseas: \n1.Círculo\n2.Estrella\n3.Cuadrado');
+    let f = prompt('Elija el número de la figura que desea: \n1.Círculo\n2.Estrella\n3.Cuadrado');
 
     switch (f) {
         case '1':
@@ -144,6 +144,14 @@ function toggleImage() {
     }
 }
 
+function changeAlt() {
+    let nuevoAlt = prompt('Escriba el nuevo texto para el atributo ALT:');
+
+    imagen.setAttribute('alt', nuevoAlt);
+}
+
+
+
 
 
 //Conexion de eventos
@@ -169,6 +177,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnChangeImageNext').addEventListener('click', changeImageNext);
     document.getElementById('btnChangeImagePrev').addEventListener('click', changeImagePrev);
     document.getElementById('btnToggleImage').addEventListener('click', toggleImage);
+    document.getElementById('btnChangeAlt').addEventListener('click', changeAlt);
 
 
 
