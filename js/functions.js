@@ -121,6 +121,18 @@ function chooseFigure() {
 }
 
 
+const arregloImagenes = ["img/imagen.jpg", "img/imagen2.jpg", "img/imagen3.jpg"];
+let index = 0;
+const imagen = document.getElementById("mainImage");
+
+function changeImageNext() {
+    index = (index + 1) % arregloImagenes.length;
+    imagen.src = arregloImagenes[index];
+}
+
+
+
+
 
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
@@ -141,7 +153,8 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnRemoveParagraph').addEventListener('click', removeParagraph);
     //Atributos (8)
     document.getElementById('btnHexColor').addEventListener('click', hexColor);
-    document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
+    document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure);
+    document.getElementById('btnChangeImageNext').addEventListener('click', changeImageNext);
 
 
 
