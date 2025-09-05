@@ -91,6 +91,36 @@ function hexColor() {
     figure.style.backgroundColor = color;
 }
 
+function chooseFigure() {
+    let f = prompt('Elige el número de la figura que deseas: \n1.Círculo\n2.Estrella\n3.Cuadrado');
+
+    switch (f) {
+        case '1':
+            title.innerText = 'Circulo';
+
+            figure.style.borderRadius = '50%';
+            figure.style.clipPath = 'none'
+            break;
+        case '2':
+            title.innerText = 'Estrella';
+
+            figure.style.clipPath = 'polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)';
+            break;
+        case '3':
+            title.innerText = 'Cuadrado';
+
+            figure.style.clipPath = 'none';
+            figure.style.borderRadius = '0';
+
+            break;
+
+        default:
+            alert('Seleccione 1,2 o 3, recuerde ingresar un numero valido')
+            break;
+    }
+}
+
+
 
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
@@ -111,6 +141,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnRemoveParagraph').addEventListener('click', removeParagraph);
     //Atributos (8)
     document.getElementById('btnHexColor').addEventListener('click', hexColor);
+    document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure)
 
 
 
