@@ -130,7 +130,10 @@ function changeImageNext() {
     imagen.src = arregloImagenes[index];
 }
 
-
+function changeImagePrev() {
+    index = (index - 1) % arregloImagenes.length;
+    imagen.src = arregloImagenes[index];
+}
 
 
 
@@ -155,6 +158,7 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnHexColor').addEventListener('click', hexColor);
     document.getElementById('btnChooseFigure').addEventListener('click', chooseFigure);
     document.getElementById('btnChangeImageNext').addEventListener('click', changeImageNext);
+    document.getElementById('btnChangeImagePrev').addEventListener('click', changeImagePrev);
 
 
 
