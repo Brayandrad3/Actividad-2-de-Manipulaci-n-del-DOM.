@@ -83,6 +83,14 @@ function removeParagraph() {
     p.removeChild(ultimo);
 }
 
+//Manipulacion de atributos
+
+function hexColor() {
+    let color = prompt('Ingrese el codigo de color HEX que desea para la figura, no olvide el colocar el:\n #');
+
+    figure.style.backgroundColor = color;
+}
+
 
 //Conexion de eventos
 document.addEventListener('DOMContentLoaded', function () {
@@ -101,6 +109,9 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnChangeParagraph').addEventListener('click', changeParagraph);
     document.getElementById('btnAddParagraph').addEventListener('click', addParagraph);
     document.getElementById('btnRemoveParagraph').addEventListener('click', removeParagraph);
+    //Atributos (8)
+    document.getElementById('btnHexColor').addEventListener('click', hexColor);
+
 
 
 
