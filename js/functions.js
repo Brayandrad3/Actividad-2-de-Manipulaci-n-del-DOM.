@@ -158,9 +158,13 @@ function changeLink() {
 }
 
 function openLink() {
-    url.setAttribute('target','_blank')
+    url.setAttribute('target','_blank');
 }
 
+function disableLink() {
+    url.removeAttribute('href');
+    url.style.color = 'gray';
+}
 
 
 //Conexion de eventos
@@ -189,7 +193,6 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('btnChangeAlt').addEventListener('click', changeAlt);
     document.getElementById('btnChangeLink').addEventListener('click', changeLink);
     document.getElementById('btnOpenLink').addEventListener('click', openLink);
-
-
+    document.getElementById('btnDisableLink').addEventListener('click', disableLink);
 
 })
